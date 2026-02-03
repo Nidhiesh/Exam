@@ -1,0 +1,77 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+ 
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  margin-top: 20px;
+  
+}
+
+.dashboard-card{
+  margin-bottom: 20px;
+}
+.dashboard-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card h3 {
+  color: #333;
+}
+
+.dashboard-card p,
+.dashboard-card li {
+  color: #555;
+  font-size: 14px;
+}
+
+.start-btn {
+  margin-top: 15px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.start-btn:hover {
+  background: #15803d;
+}

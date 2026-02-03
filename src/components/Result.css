@@ -1,0 +1,74 @@
+.result-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.result-card {
+  background: white;
+  padding: 35px;
+  width: 380px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.result-card h2 {
+  margin-bottom: 10px;
+}
+
+.score {
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+/* Progress bar */
+.progress-bar {
+  width: 100%;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 15px;
+  margin: 15px 0;
+}
+
+.progress {
+  height: 100%;
+  transition: width 0.5s;
+}
+
+.pass {
+  background: #22c55e;
+}
+
+.fail {
+  background: #ef4444;
+}
+
+/* Message */
+.message {
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+/* Buttons */
+.result-btn {
+  margin-top: 15px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.dashboard-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.dashboard-btn:hover {
+  background: #2563eb;
+}

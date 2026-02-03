@@ -1,0 +1,79 @@
+# .gitignore for Secure_Exam project
+# Ignore node and build artifacts, env files, IDE files, OS junk, and logs
+
+# Node
+node_modules/
+
+# Frontend build output
+build/
+dist/
+
+# Backend node_modules
+/backend/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+pids/
+*.pid
+*.seed
+
+# Environment files (do not commit secrets)
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/backend/.env
+
+# Coverage reports
+coverage/
+
+# Test runner cache
+jest.cache
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Temporary/packaging
+tmp/
+temp/
+*.tgz
+
+# SQLite
+*.sqlite3
+*.sqlite
+*.db
+
+# Yarn v2+ (.yarn caching)
+.yarn/
+!.yarn/cache
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Ignore local VS Code workspace settings
+*.code-workspace
+
+# Optional: keep lockfiles under source control (do not ignore package-lock.json/yarn.lock by default)
+
+# End of file
