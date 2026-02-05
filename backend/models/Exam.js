@@ -1,14 +1,6 @@
 const mongoose = require("mongoose");
 
-const examSchema = new mongoose.Schema({
-  title: {
-    type: String,
-    required: true
-  },
-  duration: {
-    type: Number,
-    required: true
-  },
+const questionSchema = new mongoose.Schema({
   question: {
     type: String,
     required: true
@@ -20,6 +12,21 @@ const examSchema = new mongoose.Schema({
   correctAnswer: {
     type: String,
     required: true
+  }
+});
+
+const examSchema = new mongoose.Schema({
+  title: {
+    type: String,
+    required: true
+  },
+  duration: {
+    type: Number,
+    required: true
+  },
+  questions: {
+    type: [questionSchema],
+    default: []
   },
   createdAt: {
     type: Date,

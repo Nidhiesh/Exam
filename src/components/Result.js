@@ -2,11 +2,11 @@ import { useNavigate } from "react-router-dom";
 import "./Result.css";
 
 function Result() {
-  const score = Number(localStorage.getItem("score"));
+  const score = Number(localStorage.getItem("score")) || 0;
+  const totalQuestions = Number(localStorage.getItem("totalQuestions")) || 1;
   const navigate = useNavigate();
 
-  const total = 1;
-  const percentage = (score / total) * 100;
+  const percentage = (score / totalQuestions) * 100;
   const passed = percentage >= 50;
 
   return (
@@ -15,9 +15,14 @@ function Result() {
 
         <h2>Exam Result</h2>
 
-        <p className="score">
-          Score: <strong>{score}</strong> / {total}
-        </p>
+        <div className="score-details">
+          <p className="score">
+            Score: <strong>{score}</strong> / {totalQuestions}
+          </p>
+          <p className="percentage">
+            Percentage: <strong>{percentage.toFixed(2)}%</strong>
+          </p>
+        </div>
 
         <div className="progress-bar">
           <div

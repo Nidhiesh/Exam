@@ -27,12 +27,16 @@ app.get("/health", (req, res) => {
 });
 
 const MONGO_URI =
-  process.env.MONGO_URI || "mongodb://127.0.0.1:27017/secure-exam";
+  process.env.MONGO_URI || "mongodb://localhost:27017/secure_exam";
 
 mongoose
   .connect(MONGO_URI)
-  .then(() => console.log("MongoDB Connected"))
-  .catch((err) => console.error("MongoDB connection error:", err));
+  .then(() => console.log("✅ MongoDB Connected Successfully"))
+  .catch((err) => {
+    console.error("❌ MongoDB connection error:", err.message);
+    console.log("Make sure MongoDB is running on localhost:27017");
+    process.exit(1);
+  });
 
 console.log("Registering routes...");
 app.use("/api/auth", authRoutes);

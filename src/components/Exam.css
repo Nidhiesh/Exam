@@ -16,11 +16,16 @@
   border-radius: 10px;
 }
 
+.exam-header h2 {
+  margin: 0;
+}
+
 .timer {
   background: #ef4444;
   padding: 8px 14px;
   border-radius: 5px;
   font-weight: bold;
+  font-size: 16px;
 }
 
 /* Content layout */
@@ -38,12 +43,145 @@
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
 
-.question-card h3 {
+.question-counter {
+  background: #e0e7ff;
+  color: #4f46e5;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
   margin-bottom: 15px;
+  display: inline-block;
+}
+
+.question-card h3 {
+  margin: 15px 0;
+  color: #1e293b;
+}
+
+.question-card p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #475569;
+  line-height: 1.5;
 }
 
 .option {
-  margin: 10px 0;
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.option:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.option input {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.option label {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Navigation buttons */
+.navigation-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: #4338ca;
+}
+
+.nav-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* Submit button */
+.submit-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #15803d;
+}
+
+.submit-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* Progress bar */
+.question-progress {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.progress-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.progress-dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  border: 2px solid #cbd5e1;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.progress-dot.answered {
+  background: #10b981;
+  border-color: #059669;
+  color: white;
+  font-weight: bold;
+}
+
+.progress-dot.current {
+  background: #4f46e5;
+  border-color: #4338ca;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 8px rgba(79, 70, 229, 0.5);
 }
 
 /* Instructions */
@@ -55,26 +193,54 @@
 }
 
 .instructions h4 {
-  margin-bottom: 10px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+.instructions ul {
+  margin: 0;
+  padding-left: 20px;
 }
 
 .instructions li {
   font-size: 14px;
   margin-bottom: 8px;
+  color: #475569;
 }
 
-/* Submit button */
-.submit-btn {
-  margin-top: 20px;
-  background: #16a34a;
-  color: white;
-  border: none;
-  padding: 12px 18px;
+.error-message {
+  color: #dc2626;
+  padding: 15px;
+  background: #fee2e2;
   border-radius: 6px;
-  font-size: 16px;
-  cursor: pointer;
+  text-align: center;
 }
 
-.submit-btn:hover {
-  background: #15803d;
+@media (max-width: 768px) {
+  .exam-container {
+    padding: 20px;
+  }
+
+  .exam-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .exam-content {
+    gap: 20px;
+  }
+
+  .question-card {
+    padding: 15px;
+  }
+
+  .navigation-buttons {
+    flex-direction: column;
+  }
+
+  .nav-btn,
+  .submit-btn {
+    width: 100%;
+  }
 }

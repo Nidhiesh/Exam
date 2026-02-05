@@ -10,19 +10,38 @@
 .result-card {
   background: white;
   padding: 35px;
-  width: 380px;
+  width: 100%;
+  max-width: 420px;
   border-radius: 12px;
   text-align: center;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
 .result-card h2 {
-  margin-bottom: 10px;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.score-details {
+  margin: 20px 0;
 }
 
 .score {
-  font-size: 20px;
-  margin: 15px 0;
+  font-size: 22px;
+  margin: 10px 0;
+  color: #374151;
+}
+
+.percentage {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #6b7280;
+}
+
+.score strong,
+.percentage strong {
+  color: #2563eb;
+  font-size: 1.2em;
 }
 
 /* Progress bar */
@@ -31,8 +50,8 @@
   background: #e5e7eb;
   border-radius: 10px;
   overflow: hidden;
-  height: 15px;
-  margin: 15px 0;
+  height: 20px;
+  margin: 20px 0;
 }
 
 .progress {
@@ -41,32 +60,35 @@
 }
 
 .pass {
-  background: #22c55e;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
 }
 
 .fail {
-  background: #ef4444;
+  background: linear-gradient(90deg, #ef4444, #dc2626);
 }
 
 /* Message */
 .message {
-  font-size: 16px;
-  margin: 15px 0;
+  font-size: 18px;
+  margin: 20px 0;
+  font-weight: 500;
 }
 
 /* Buttons */
 .result-btn {
-  margin-top: 15px;
-  padding: 10px 16px;
+  margin-top: 20px;
+  padding: 12px 20px;
   border: none;
   border-radius: 6px;
   font-size: 15px;
   cursor: pointer;
+  font-weight: 500;
 }
 
 .dashboard-btn {
   background: #3b82f6;
   color: white;
+  width: 100%;
 }
 
 .dashboard-btn:hover {
